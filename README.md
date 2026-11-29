@@ -1,5 +1,7 @@
 # CloudGuard – AI-Powered Cloud Cost & Resource Optimization Engine
 
+Off Campus code - 6E4FVM
+
 A portfolio-grade FinOps application for exploring cloud spend, detecting unusual expenditure, forecasting costs and surfacing optimization opportunities.
 
 ## Features
